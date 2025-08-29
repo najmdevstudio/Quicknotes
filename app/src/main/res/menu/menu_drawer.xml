@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/notesListFragment" android:title="All Notes" android:icon="@android:drawable/ic_menu_edit"/>
+        <item android:id="@+id/notebooksFragment" android:title="Notebooks" android:icon="@android:drawable/ic_menu_agenda"/>
+        <item android:id="@+id/favoritesFragment" android:title="Favorites" android:icon="@android:drawable/btn_star_big_on"/>
+        <item android:id="@+id/settingsFragment" android:title="Settings" android:icon="@android:drawable/ic_menu_preferences"/>
+        <item android:id="@+id/aboutFragment" android:title="About" android:icon="@android:drawable/ic_menu_info_details"/>
+    </group>
+</menu>
